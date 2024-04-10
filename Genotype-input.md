@@ -1,0 +1,5 @@
+read_hapmap
+read_vcf
+read_DArTSeq_SNP
+read_DArTSeq_PA
+read_DArT_Tag
