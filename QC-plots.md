@@ -1,0 +1,3 @@
+plot_missingnes_by_marker
+plot_MAF
+plot_overall_missingness
