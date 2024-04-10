@@ -1,0 +1,4 @@
+filter_monomorphic
+filter_missing_rate_by_marker
+filter_missing_rate_by_indv
+filter_MAF
