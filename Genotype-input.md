@@ -129,7 +129,7 @@ head(geno$meta)
 5   33063722|F|0-5:G>C-5:G>C Chr06  9830612
 6 33061009|F|0-29:G>A-29:G>A Chr11 52023083
 ```
-read_DArTSeq_PA
+### read_DArTSeq_PA
 
 ```r
 > dart_PA_path <- 'tests/DartSeq_fmt/DartSeq/Report_DCob23-8528_SilicoDArT_1.csv'
@@ -164,7 +164,7 @@ read_DArTSeq_PA
 5  3370453 Chr02 22130661
 6 22335105 Chr06 28419127
 ```
-read_DArT_Tag
+### read_DArT_Tag
 ```r
 
 > counts.file = 'tests/DartSeq_fmt/DArT_TAG_sweet_potato/DP23-8340_Allele_match_counts_collapsed.csv'
